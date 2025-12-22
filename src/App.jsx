@@ -7,7 +7,7 @@ export default function App() {
 
   const ListOfEpisodes = () => {
     return (
-      <>
+      <div id="list">
         <h2>Episodes</h2>
         <ul>
           {
@@ -23,32 +23,32 @@ export default function App() {
             })
           }
         </ul>
-      </>
+      </div>
     )
   }
 
   const EpisodeDetails = () => {
     return (
-      <>
+      <div id="details">
         <h2>Episode {selectedEpisode.id}</h2>
         <p>{selectedEpisode.title}</p>
         <p>{selectedEpisode.description}</p>
         <button>Watch now!</button>
-      </>
+      </div>
     )
   }
 
   return (
     <>
       <h1>Dark Echoes</h1>
-      <div>
+      <main>
         <ListOfEpisodes />
         {
           selectedEpisode.id ?
             <EpisodeDetails /> :
             <p>Please select an Episode</p>
         }
-      </div>
+      </main>
     </>
   )
 
